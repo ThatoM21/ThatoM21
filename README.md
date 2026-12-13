@@ -2,7 +2,7 @@ Hi there 👋
 
 I'm Thato <br>
 🎓 BSc IT student graduating in 2027 <br>
-📊 Aspiring Data Engineer & Data Analyst <br>
+📊 Aspiring Data Engineer & Software Developer <br>
 🐍 Python Developer <br>
 
 I enjoy turning raw data into meaningful insights and building data-driven solutions that solve real-world problems. <br>
