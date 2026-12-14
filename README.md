@@ -56,6 +56,15 @@ An Airbnb-style vacation-rental web application for South Africa 🇿🇦. Guest
 - 💰 Prices are shown in South African Rand (ZAR)
 - 🧰 **Built with:** ASP.NET Core MVC on .NET 8, Entity Framework Core, SQL Server LocalDB, and Bootstrap 5.3
 
+### 🧭 [MyGuide](https://github.com/ThatoM21/My-Guide)
+
+A Flutter tourism and navigation app for visitors exploring Pretoria CBD. It helps people discover attractions, restaurants, historical sites, parks, and museums, then find their way around the city. 🇿🇦
+
+- 🗺️ Explore places, navigate, save favourites, build itineraries, and keep track of visited spots
+- 🛡️ Includes safety information, with optional landmark recognition and AI visitor guidance
+- 🗄️ **My contribution:** database-team work connecting PostgreSQL to Django, running migrations, and updating tourism and trips models
+- 🧰 **Built with:** Flutter, Dart, Django REST Framework, and PostgreSQL
+
 ### 📊 Other projects & areas I'm exploring
 
 - Data analysis and visualization with Power BI
