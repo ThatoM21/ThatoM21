@@ -17,15 +17,6 @@ I enjoy turning raw data into meaningful insights and building data-driven solut
 - 🔗 Work with SQL, APIs, and structured datasets
 - ☁️ Learn cloud and data engineering concepts step by step
 
-## 🧠 Tech Stack
-
-The image below is a **tech-stack badge example from StayBnB**. The table includes technologies I've used across my projects and learning journey.
-
-<p align="center">
-  <img src="assets/tech-stack-example.png" alt="StayBnB technology stack: .NET 8, ASP.NET Core MVC, Entity Framework Core 8.0.11, SQL Server LocalDB, and Bootstrap 5.3" width="100%" />
-  <br />
-  <sub>🏡 StayBnB stack example · .NET 8 · ASP.NET Core MVC · EF Core 8.0.11 · SQL Server LocalDB · Bootstrap 5.3</sub>
-</p>
 
 | Area | Technologies |
 | --- | --- |
